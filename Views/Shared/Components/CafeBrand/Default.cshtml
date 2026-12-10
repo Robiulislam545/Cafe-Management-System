@@ -1,0 +1,25 @@
+@{
+    var type = ViewBag.Type as string;
+    var name = ViewBag.CafeName as string;
+}
+
+@if (type == "Admin")
+{
+    <div class="sidebar-logo d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+        <i class="fas fa-mug-hot fa-2x me-3"></i>
+        <h3 class="fs-4">@name</h3>
+    </div>
+}
+else if (type == "UserNavbar")
+{
+    <span class="logo-icon">☕</span>
+    <span class="logo-text">@name</span>
+}
+else if (type == "Title")
+{
+    @name
+}
+else
+{
+    <span>@name</span>
+}

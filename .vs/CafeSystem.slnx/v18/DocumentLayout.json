@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\cafe a project C#\\cafee-shop-antigra\\CafeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF3AA8B-E9AD-6D61-1D8A-6FF62562E88B}|CafeSystem.csproj|c:\\users\\user\\downloads\\cafe a project c#\\cafee-shop-antigra\\cafesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7EF3AA8B-E9AD-6D61-1D8A-6FF62562E88B}|CafeSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EF3AA8B-E9AD-6D61-1D8A-6FF62562E88B}|CafeSystem.csproj|c:\\users\\user\\downloads\\cafe a project c#\\cafee-shop-antigra\\cafesystem\\cafesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7EF3AA8B-E9AD-6D61-1D8A-6FF62562E88B}|CafeSystem.csproj|solutionrelative:cafesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\cafe a project C#\\cafee-shop-antigra\\CafeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\cafe a project C#\\cafee-shop-antigra\\CafeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T19:25:04.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CafeSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\cafe a project C#\\cafee-shop-antigra\\CafeSystem\\CafeSystem.csproj",
+              "RelativeDocumentMoniker": "CafeSystem.csproj",
+              "ToolTip": "C:\\Users\\User\\Downloads\\cafe a project C#\\cafee-shop-antigra\\CafeSystem\\CafeSystem.csproj",
+              "RelativeToolTip": "CafeSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T15:38:01.516Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

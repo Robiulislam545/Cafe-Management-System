@@ -1,0 +1,66 @@
+@model IEnumerable<CafeSystem.Models.Notification>
+@{
+    var count = ViewBag.UnreadCount;
+}
+
+<a href="#" class="text-secondary position-relative me-3" id="notificationDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+    <i class="fas fa-bell fa-lg"></i>
+    @if (count > 0)
+    {
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="notificationBadge" style="font-size: 0.5rem;">
+            @count
+        </span>
+    }
+</a>
+
+<ul class="dropdown-menu dropdown-menu-end shadow border-0" aria-labelledby="notificationDropdown" style="width: 320px; max-height: 400px; overflow-y: auto;">
+    <li class="dropdown-header border-bottom d-flex justify-content-between align-items-center py-2 px-3">
+        <span class="fw-bold text-dark">Notifications</span>
+        <span class="badge bg-primary rounded-pill">@count New</span>
+    </li>
+    
+    @if (Model != null && Model.Any())
+    {
+        @foreach (var note in Model)
+        {
+            <li>
+                <a href="#" class="dropdown-item py-2 px-3 border-bottom notification-item" data-id="@note.Id">
+                    <div class="d-flex align-items-start">
+                        <div class="me-3 mt-1">
+                            @if (note.Type == "Order") { <i class="fas fa-shopping-bag text-primary"></i>; }
+                            else if (note.Type == "Stock") { <i class="fas fa-exclamation-triangle text-warning"></i>; }
+                            else if (note.Type == "User") { <i class="fas fa-user-plus text-success"></i>; }
+                            else { <i class="fas fa-info-circle text-info"></i>; }
+                        </div>
+                        <div>
+                            <p class="mb-0 small text-wrap text-dark">@note.Message</p>
+                            <small class="text-muted" style="font-size: 0.7rem;">@note.CreatedAt.ToLocalTime().ToString("g")</small>
+                        </div>
+                    </div>
+                </a>
+            </li>
+        }
+    }
+    else
+    {
+        <li class="p-3 text-center text-muted small">No new notifications</li>
+    }
+</ul>
+
+<script>
+    // Simple inline script to handle click if not handled globally
+    // Actually, AdminLayout script is better place, but let's ensure clicks mark as read.
+    document.querySelectorAll('.notification-item').forEach(item => {
+        item.addEventListener('click', function(e) {
+            e.preventDefault();
+            var id = this.getAttribute('data-id');
+            fetch('/Notifications/MarkRead?id=' + id, { method: 'POST' })
+            .then(res => {
+                if(res.ok) {
+                    // Redirect based on content or just reload for now
+                   window.location.reload();
+                }
+            });
+        });
+    });
+</script>
